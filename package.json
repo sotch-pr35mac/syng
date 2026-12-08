@@ -48,7 +48,7 @@
 		"svelte": "5.56.4",
 		"svelte-check": "^4.7.6",
 		"svelte-spa-router": "^5.1.0",
-		"terser": "^5.51.2",
+		"terser": "^5.51.4",
 		"typescript": "^6.0.2",
 		"typescript-eslint": "^8.71.1",
 		"vite": "^8.3.4",
